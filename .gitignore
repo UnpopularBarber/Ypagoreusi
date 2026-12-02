@@ -1,0 +1,19 @@
+# Αρχεία build
+bin/
+obj/
+publish/
+
+# Μοντέλα (κατεβαίνουν αυτόματα, είναι πολύ μεγάλα για το GitHub)
+models/
+*.bin
+
+# Προσωπικά / παραγόμενα κατά την εκτέλεση
+settings.json
+*.log
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
